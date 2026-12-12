@@ -29,12 +29,12 @@ export default function HeroSection({ onNavigate }: HeroSectionProps) {
         <div className="space-y-8">
           <div>
             <p className="text-lg font-semibold text-transparent bg-clip-text bg-linear-to-r from-purple-400 via-pink-400 to-red-400 mb-4">
-              Welcome to my portfolio
+              Welcome to my portfolioo
             </p>
             <h2 className="text-7xl md:text-8xl font-black leading-tight mb-6">
               Hi, I&apos;m{" "}
               <span className="text-transparent bg-clip-text bg-linear-to-r from-purple-400 via-pink-400 to-red-400">
-                Sujal Patel
+                Raj Patel
               </span>
             </h2>
           </div>

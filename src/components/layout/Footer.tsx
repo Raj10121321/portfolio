@@ -43,7 +43,7 @@ export default function Footer() {
         </div>
         <div className="border-t border-gray-800 pt-8">
           <p className="text-gray-500 font-medium">
-            &copy; 2024 Sujal Patel. All rights reserved. | Built with Next.js
+            &copy; 2024 Raj Patel. All rights reserved. | Built with Next.js
             &amp; Tailwind CSS
             <span className="text-transparent bg-clip-text bg-linear-to-r from-purple-500 via-pink-500 to-red-500">
               .

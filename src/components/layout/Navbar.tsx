@@ -18,7 +18,7 @@ export default function Navbar({ activeSection, onNavigate }: NavbarProps) {
             S
           </div>
           <h1 className="text-2xl font-bold bg-linear-to-r from-purple-400 via-pink-400 to-red-400 bg-clip-text text-transparent">
-            Sujal Patel
+            Raj Patel
           </h1>
         </div>
         <ul className="hidden md:flex gap-8">
